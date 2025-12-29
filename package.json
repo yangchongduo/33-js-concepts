@@ -4,5 +4,8 @@
   },
   "scripts": {
     "test": "lint-md README.md"
+  },
+  "dependencies": {
+    "canvas": "^3.2.0"
   }
 }
